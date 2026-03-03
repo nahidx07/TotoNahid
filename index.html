@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রফেশনাল বিজনেস পোর্টফোলিও</title>
+    
+    <style>
+        /* কালার এবং ফন্ট সেটআপ */
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e293b;
+            --text-color: #334155;
+            --light-bg: #f8fafc;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+            scroll-behavior: smooth;
+        }
+
+        /* নেভিগেশন */
+        header {
+            background: var(--white);
+            padding: 1rem 5%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--secondary-color);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        /* হিরো সেকশন */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1e293b 0%, #2563eb 100%);
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            background: var(--white);
+            color: var(--primary-color);
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--secondary-color);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* সার্ভিস সেকশন */
+        section {
+            padding: 100px 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        /* কন্টাক্ট সেকশন */
+        .contact-container {
+            max-width: 700px;
+            margin: auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        form button {
+            width: 100%;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        /* ফুটার */
+        footer {
+            background: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* মোবাইল রেসপনসিভ */
+        @media (max-width: 768px) {
+            nav ul { display: none; } /* মোবাইলে মেনু হাইড করার জন্য */
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">MyBusiness</div>
+        <nav>
+            <ul>
+                <li><a href="#home">হোম</a></li>
+                <li><a href="#services">সেবা</a></li>
+                <li><a href="#portfolio">পোর্টফোলিও</a></li>
+                <li><a href="#contact">যোগাযোগ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>আপনার ব্যবসার ডিজিটাল যাত্রা শুরু হোক এখানে</h1>
+        <p>আমরা আপনাকে আধুনিক প্রযুক্তি এবং সৃজনশীল ডিজাইন দিয়ে আপনার ব্র্যান্ডকে বিশ্বজুড়ে পরিচিত করতে সাহায্য করি।</p>
+        <a href="#contact" class="btn">ফ্রি কনসালটেশন নিন</a>
+    </section>
+
+    <section id="services">
+        <div class="section-title">
+            <h2>আমরা যা করি</h2>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>ব্র্যান্ডিং</h3>
+                <p>আমরা আপনার ব্যবসার জন্য একটি ইউনিক এবং শক্তিশালী ব্র্যান্ড আইডেন্টিটি তৈরি করি।</p>
+            </div>
+            <div class="card">
+                <h3>ওয়েব ডেভেলপমেন্ট</h3>
+                <p>রেসপনসিভ এবং সুপার-ফাস্ট ওয়েবসাইট তৈরি করা আমাদের প্রধান বৈশিষ্ট্য।</p>
+            </div>
+            <div class="card">
+                <h3>মার্কেটিং</h3>
+                <p>সঠিক গ্রাহকের কাছে পৌঁছানোর জন্য কার্যকর ডিজিটাল মার্কেটিং স্ট্র্যাটেজি।</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title">
+            <h2>আমাদের সাথে কথা বলুন</h2>
+        </div>
+        <div class="contact-container">
+            <form action="#">
+                <input type="text" placeholder="আপনার নাম" required>
+                <input type="email" placeholder="আপনার ইমেইল" required>
+                <textarea rows="5" placeholder="আপনার মেসেজ লিখুন..."></textarea>
+                <button type="submit">মেসেজ পাঠান</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; ২০২৬ MyBusiness | ডিজাইন এবং ডেভেলপমেন্ট করেছেন আপনার নাম</p>
+    </footer>
+
+</body>
+</html>
